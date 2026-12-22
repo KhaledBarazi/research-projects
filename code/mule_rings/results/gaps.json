@@ -1,0 +1,38 @@
+{
+ "Same styles: Network less Rules": {
+  "gap": 0.626,
+  "se": 0.011907538523314144,
+  "wins": 20,
+  "of": 20
+ },
+ "Same styles: Network less Account": {
+  "gap": 0.185,
+  "se": 0.008029550685469662,
+  "wins": 20,
+  "of": 20
+ },
+ "Same styles: Network less Retrained": {
+  "gap": 0.0115,
+  "se": 0.0031013579368772623,
+  "wins": 14,
+  "of": 20
+ },
+ "New style: Network less Rules": {
+  "gap": 0.282,
+  "se": 0.013467309347179622,
+  "wins": 20,
+  "of": 20
+ },
+ "New style: Network less Account": {
+  "gap": 0.03649999999999999,
+  "se": 0.014658839618038268,
+  "wins": 15,
+  "of": 20
+ },
+ "New style: Network less Retrained": {
+  "gap": -0.479,
+  "se": 0.010758105879069195,
+  "wins": 0,
+  "of": 20
+ }
+}

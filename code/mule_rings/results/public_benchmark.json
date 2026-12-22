@@ -1,0 +1,20 @@
+{
+ "20K_cycle200": {
+  "laundering_accounts": 945,
+  "flagged": 599,
+  "precision": 1.0,
+  "recall": 0.6338624338624339
+ },
+ "20K_fanin200": {
+  "laundering_accounts": 954,
+  "flagged": 643,
+  "precision": 1.0,
+  "recall": 0.6740041928721174
+ },
+ "20K_fanin200cycle200": {
+  "laundering_accounts": 1804,
+  "flagged": 1197,
+  "precision": 1.0,
+  "recall": 0.6635254988913526
+ }
+}

@@ -1,0 +1,110 @@
+{
+  "first_month": "2006-01",
+  "split": "2014-12",
+  "test": [
+    "2015-01",
+    "2026-11"
+  ],
+  "configurations": 24,
+  "chosen": {
+    "lookback": 3,
+    "skip": 0,
+    "held": 6
+  },
+  "development": {
+    "momentum": {
+      "months": 108,
+      "annual_return": 0.132739,
+      "volatility": 0.111865,
+      "sharpe": 0.929192,
+      "max_drawdown": -0.23724,
+      "worst_month": -0.07987,
+      "expected_shortfall_95": -0.062598
+    },
+    "equal_weight": {
+      "months": 108,
+      "annual_return": 0.083954,
+      "volatility": 0.130223,
+      "sharpe": 0.481782,
+      "max_drawdown": -0.412054,
+      "worst_month": -0.1604,
+      "expected_shortfall_95": -0.095418
+    },
+    "spy": {
+      "months": 108,
+      "annual_return": 0.079204,
+      "volatility": 0.152211,
+      "sharpe": 0.402636,
+      "max_drawdown": -0.507848,
+      "worst_month": -0.165187,
+      "expected_shortfall_95": -0.1065
+    }
+  },
+  "test_period": {
+    "momentum": {
+      "months": 143,
+      "annual_return": 0.056132,
+      "volatility": 0.114354,
+      "sharpe": 0.403713,
+      "max_drawdown": -0.190895,
+      "worst_month": -0.073251,
+      "expected_shortfall_95": -0.06638
+    },
+    "equal_weight": {
+      "months": 143,
+      "annual_return": 0.090693,
+      "volatility": 0.118319,
+      "sharpe": 0.673234,
+      "max_drawdown": -0.19015,
+      "worst_month": -0.117045,
+      "expected_shortfall_95": -0.072142
+    },
+    "spy": {
+      "months": 143,
+      "annual_return": 0.130815,
+      "volatility": 0.148779,
+      "sharpe": 0.798337,
+      "max_drawdown": -0.239272,
+      "worst_month": -0.124871,
+      "expected_shortfall_95": -0.089124
+    }
+  },
+  "grid_test_sharpe": {
+    "min": 0.237419,
+    "median": 0.532,
+    "max": 0.672692,
+    "chosen": 0.403713,
+    "chosen_rank": 21
+  },
+  "sharpe_gap_vs_equal_weight": {
+    "gap": -0.269521,
+    "low": -0.646313,
+    "high": 0.051633
+  },
+  "regression": {
+    "alpha_annual": -0.01362,
+    "alpha_se": 0.022467,
+    "alpha_t": -0.606227,
+    "beta_spy": 0.512566,
+    "beta_tlt": 0.121068
+  },
+  "deflated_sharpe_dev": 0.968212,
+  "deflated_hurdle_annual": 0.266528,
+  "overfit_probability": 0.646825,
+  "overfit_splits": 252,
+  "turnover_annual": 8.871755,
+  "cost_sensitivity": {
+    "0": 0.482883,
+    "5": 0.443295,
+    "10": 0.403713,
+    "20": 0.324577,
+    "50": 0.087672
+  },
+  "average_cash_share": 0.076923,
+  "ridge": {
+    "months": 143,
+    "mean_ic": -0.032252,
+    "ic_t": -0.989299,
+    "r2": -0.007356
+  }
+}
